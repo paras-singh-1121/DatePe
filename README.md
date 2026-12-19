@@ -46,8 +46,8 @@ DatePe/
 
 ## Deployment (Render + Vercel)
 
-- **Frontend (Vercel):** `VERCEL WILL BE HERE` (Root Directory: `client`, optional env var `VITE_API_URL=RENDER URL WILL COME HERE`)
-- **Backend (Render):** `RENDER URL WILL COME HERE` (Root Directory: `server`, env vars: `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-2.5-flash`, `CLIENT_ORIGIN=VERCEL WILL BE HERE`)
+- **Frontend (Vercel):** `VERCEL WILL BE HERE` (Root Directory: `client`, optional env var `VITE_API_URL=https://datepe-0911.onrender.com`)
+- **Backend (Render):** `https://datepe-0911.onrender.com` (Root Directory: `server`, env vars: `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-2.5-flash`, `CLIENT_ORIGIN=VERCEL WILL BE HERE`)
 - **Local Development:** Leave `VITE_API_URL` empty in `client/.env` so Vite proxies `/api` to `http://localhost:5000`.
 
 ## Setup

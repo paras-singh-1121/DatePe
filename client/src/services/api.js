@@ -1,4 +1,4 @@
-// const DEFAULT_PROD_API_URL = ''; RENDER LINK WILL COME HERE
+const DEFAULT_PROD_API_URL = 'https://datepe-0911.onrender.com';
 
 const API_BASE = (
   import.meta.env.VITE_API_URL ||
