@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.example
+server/.env
+server/.env.example
+client/.env
+client/.env.example
+
+# Build outputs
+client/dist/
+dist/
+build/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+server/uploads/
+.DS_Store
